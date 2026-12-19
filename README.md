@@ -1,6 +1,6 @@
 # Differential DNA Methylation Analysis in Post-mortem Hippocampus of Patients with Bipolar Disorder and Controls
 
-**Undergraduate Research Intern 2019 Fall, Personal project**
+**Undergraduate Course 2019 Fall, Personal project at RISE (Research Intensive Self-motivated Education)**
 
 Genome-wide DNA methylation analysis of bipolar disorder using a public post-mortem hippocampus tissue dataset.
 
@@ -8,6 +8,8 @@ Genome-wide DNA methylation analysis of bipolar disorder using a public post-mor
 ![ChAMP](https://img.shields.io/badge/Bioconductor-ChAMP-3EC6E0?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 [![GEO](https://img.shields.io/badge/GEO-GSE129428-6C63FF?style=flat-square)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129428)
+
+> *Conducted as an Undergraduate Research Assistant at **BCGLab**, **Division of Life Sciences**, Incheon National University.*
 
 ## Background
 
